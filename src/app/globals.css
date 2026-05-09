@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+/* EMUINVENT brand greens + professional light surfaces */
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --color-emu-deep: #06120c;
+  --color-emu-bg: #0d2818;
+  --color-emu-elevated: #143a28;
+  --color-emu-forest: #1a4d3a;
+  --color-emu-forest-mid: #1e5c40;
+  --color-emu-lime: #c8f06a;
+  --color-emu-lime-bright: #dff589;
+  --color-emu-lime-dim: #8fb84a;
+  --color-emu-ink: #0a1f14;
+  --color-emu-mist: #b8d4c4;
+  --color-emu-muted: #8aa899;
+}
+
+body {
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+}

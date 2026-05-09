@@ -1,0 +1,27 @@
+# Firebase App Hosting (Blaze / Cloud Run). On the free Spark plan, use
+# static export + Hosting instead: npm run deploy:hosting (see firebase.json).
+#
+# Firebase App Hosting (Next.js on Cloud Run)
+# https://firebase.google.com/docs/app-hosting
+#
+# Setup:
+# 1. firebase login  (npm i -g firebase-tools)
+# 2. Copy .firebaserc.example → .firebaserc and set your project id
+# 3. Console → Build → App Hosting → Create backend
+#    - App root: this directory (tm-classifier), or your repo path to it
+#    - Add NEXT_PUBLIC_* env vars (same as .env.local) under Backend → Environment
+# 4. Authentication → Settings → Authorized domains → add your *.web.app / custom domain
+# 5. Deploy: push to the connected branch, or:
+#    firebase apphosting:rollouts:create YOUR_BACKEND_ID --git-branch main --project YOUR_PROJECT_ID
+#
+# Console env vars override entries below. Uncomment to commit non-secret defaults only.
+
+runConfig:
+  minInstances: 0
+  maxInstances: 20
+  concurrency: 80
+  cpu: 1
+  memoryMiB: 1024
+
+scripts:
+  buildCommand: npm run build
